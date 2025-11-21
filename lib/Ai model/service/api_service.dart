@@ -34,7 +34,7 @@ class ApiService {
         return data['choices'][0]['message']['content'];
       } else {
         print("Error: ${response.body}");
-        throw Exception("Failed to fetch response");
+        throw Exception("Failed to ftch response");
       }
     } catch (e) {
       print("API Error: $e");
